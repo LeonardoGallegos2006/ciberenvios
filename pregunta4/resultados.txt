@@ -1,0 +1,14 @@
+RESULTADOS DE LA PRUEBA DE RENDIMIENTO
+
+Endpoint: GET https://quickpizza.grafana.com/api/quotes
+Configuración: 10 usuarios, 10 segundos de rampa, 5 iteraciones
+Solicitudes ejecutadas: 50
+Promedio de respuesta: 250.7 ms (250 ms en el resumen de JMeter)
+Tiempo mínimo: 145 ms
+Tiempo máximo: 1372 ms
+Porcentaje de errores: 0%
+Respuestas HTTP 200: 50 de 50
+Throughput: 4.9 solicitudes/s
+Fecha de ejecución: 17/12/2026
+
+La captura del Summary Report se agrega por separado.
